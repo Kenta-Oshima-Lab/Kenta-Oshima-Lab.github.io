@@ -29,19 +29,20 @@ author_profile: true
 
 ## 特異点フリーな軌道最適化手法の構築
 
-宇宙機の軌道設計では、様々な制約条件を満たしつつ、燃料消費量や飛行時間など何らかのコストを最小化する軌道最適化問題を解く必要が生じます。当研究室では、重力ポテンシャルの特異点を除去するために従来用いられてきた正則化手法を、制御入力がゼロとなる状態を特異点にもつ燃料最小化問題に適用することで、特異点フリーな収束性の良い最適化手法を開発しました。提案手法を様々な軌道遷移問題に応用し、従来解と比較して燃料消費がより少ない解や、収束が難しいことで知られる三体・低推力・多周回の遷移軌道を求められることを示しました。  
+宇宙機の軌道設計では、様々な制約条件を満たしつつ、燃料消費量や飛行時間など何らかのコストを最小化する軌道最適化問題を解く必要が生じます。当研究室では、重力ポテンシャルの特異点を除去するために従来用いられてきた正則化手法を、制御入力がゼロとなる状態を特異点にもつ燃料最小化問題にはじめて適用することで、特異点フリーな収束性の良い最適化手法を開発しました。提案手法を様々な軌道遷移問題に応用し、従来解と比較して燃料消費がより少ない解や、収束が難しいことで知られる三体・低推力・多周回のbang-bang制御構造をもつ遷移解を、正確かつ安定して求められることを示しました。提案手法の有効性のさらなる検証も進めており、目的関数および制約関数の解析的な二次導関数の実装による収束性の向上や、太陽潮汐力と多重月スイングバイを利用する複雑な遷移軌道の計算における有用性を確認できています．  
 ### 関連論文
 - [Regularizing fuel-optimal multi-impulse trajectories](https://link.springer.com/article/10.1007/s42064-023-0176-2)
 - [Regularized direct method for low-thrust trajectory optimization: Minimum-fuel transfer between cislunar periodic orbits](https://www.sciencedirect.com/science/article/abs/pii/S027311772300426X)
 - [The Impact of Second-Order Analytical Derivatives on Regularized Direct Multiple Shooting Method for Impulsive Spacecraft Trajectory Optimization](https://www.worldscientific.com/doi/10.1142/S2737480724500018?srsltid=AU7gw4U3dhT1TK-sCUVZz7AyR2AhZWOB9711dnq1kXZF53NaKX-PUjEG)
+- [Database Approach for Synthesizing a Ballistic OTV Flight Sequence Connecting Lunar NRHO to SEL2 Small Halo Orbit](https://www.researchgate.net/publication/398561211_Database_Approach_for_Synthesizing_a_Ballistic_OTV_Flight_Sequence_Connecting_Lunar_NRHO_to_SEL2_Small_Halo_Orbit)
 
 ## 月スイングバイ・太陽潮汐力を利用した軌道設計
 
 地球周回軌道を大きく変化させるには、月・太陽重力の利用が有効です。私たちは月スイングバイや太陽潮汐力を積極的に利用することで、様々な目的地（月，月近傍の準周期軌道など）に燃料消費を抑えて到達できる軌道を設計しています。また、複数回の月スイングバイや太陽潮汐力を利用するフェーズを含む複雑なシーケンスの軌道を体系的に設計するため、3次元モデルにおいて月から月に遷移する軌道のデータベース（3D Moon-to-Moon database）を作成し、軌道間輸送機の軌道設計に応用しました。
 ### 関連論文
-- [Database Approach for Synthesizing a Ballistic OTV Flight Sequence Connecting Lunar NRHO to SEL2 Small Halo Orbit](https://www.researchgate.net/publication/398561211_Database_Approach_for_Synthesizing_a_Ballistic_OTV_Flight_Sequence_Connecting_Lunar_NRHO_to_SEL2_Small_Halo_Orbit)
 - [Low-energy transfers to the Moon with long transfer time](https://link.springer.com/article/10.1007/s10569-019-9883-7)
 - [EQUULEUS Trajectory Design](https://link.springer.com/article/10.1007/s40295-019-00206-y)
+- [Database Approach for Synthesizing a Ballistic OTV Flight Sequence Connecting Lunar NRHO to SEL2 Small Halo Orbit](https://www.researchgate.net/publication/398561211_Database_Approach_for_Synthesizing_a_Ballistic_OTV_Flight_Sequence_Connecting_Lunar_NRHO_to_SEL2_Small_Halo_Orbit)
 - [Transfer from Lunar Gateway to Sun-Earth Halo Orbits Using Solar Sails](https://arc.aiaa.org/doi/10.2514/1.A35559)
 
 <!--
